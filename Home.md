@@ -1,6 +1,6 @@
 # Séance 1
 
-Membres : Anaïs et Camille
+## Membres : Anaïs et Camille
 
 Réalisation de la classe "Pieces" dans laquelle on définit chaque pièce et leurs déplacements. 
 
