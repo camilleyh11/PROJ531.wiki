@@ -15,11 +15,11 @@ Création des cases de l'échiquier et l'échiquier, affichage de la première l
 
 ### Membres : Anaïs et Elsa 
 
-Réalisation de l'échiquier ....
+Finalisation de l'échiquier.
 
 ### Membre : Camille 
 
-Réalisation des pièces ....
+Réalisation des déplacements du pion et de la reine. 
 
 ### Membre : Saphya
 
