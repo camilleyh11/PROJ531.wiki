@@ -8,4 +8,21 @@ Le code n'est pas encore opérationnel car nous n'avons pas encore mis en commun
 
 Remarque : lors de cette première séance, nous avons travaillé deux par deux pour mieux se répartir le travail lors des prochaines séances.
 
+### Membres : Elsa et Saphya
+Création des cases de l'échiquier et l'échiquier, affichage de la première ligne de l'échiquier.
+
+# Séance 2
+
+### Membres : Anaïs et Elsa 
+
+Réalisation de l'échiquier ....
+
+### Membre : Camille 
+
+Réalisation des pièces ....
+
+### Membre : Saphya
+
+Recherche sur les déplacements possible de la pièce roi et de ses règles spéciales.
+Et réalisation de ses déplacements.
 
