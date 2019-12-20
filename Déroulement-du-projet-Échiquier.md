@@ -26,3 +26,12 @@ Réalisation des déplacements du pion et de la reine.
 Recherche sur les déplacements possible de la pièce roi et de ses règles spéciales.
 Et réalisation de ses déplacements.
 
+# Séance 3
+
+### Membres : Elsa et Saphya
+
+Mise en commun des pièces de l'échiquier (non finalisée).
+
+### Membres : Anaïs et Camille
+
+Recherche sur le moteur du jeu et sur l'insertion d'image avec pygame. 
