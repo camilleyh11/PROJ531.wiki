@@ -50,7 +50,7 @@ Commencer à rédiger le rapport.
 
 ### Membres : Anaïs et Elsa 
 
-Déplacements des pièces.
+Déplacements des pièces finis. Gestion des tours avec deux joueurs humain (d'abord les blancs puis les noirs). Gestion des pièces mangées.
 
 ### Membre : Camille et Saphya
 
