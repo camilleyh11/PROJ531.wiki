@@ -1,13 +1,14 @@
 Nous allons définir ici les termes propres au domaine du projet:
 
-## les rôles des pièces et leurs spécificités en programmation: 
 
+## le principe de l'échiquier en programmation: 
 Un jeu d'échecs comporte 32 pièces, 16 blanches et 16 noires.
 Chaque camp possède les pièces suivantes : 1 roi, 1 dame, 2 cavaliers, 2 fous, 2 tours et 8 pions
 
 Une pièce ne peut jamais passer par-dessus une autre pièce excepté le cavalier. 
 Une pièce peut être prise par l'adversaire : une pièce est capturée quand une pièce arrive sur la même case qu'une pièce adverse. Dans ce cas la pièce capturée est retirée du jeu. 
 
+## les rôles des pièces et leurs spécificités en programmation: 
 #### **le pion:**
 
 Le pion peut avancer uniquement avancer de 2 cases lors de son premier déplacement. Pour son deuxième mouvement, il peut seulement avancer d'une case devant lui mais jamais reculer.
