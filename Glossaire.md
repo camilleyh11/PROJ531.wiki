@@ -1,14 +1,15 @@
 Nous allons définir ici les termes propres au domaine du projet:
 
-## le rôle et spécificité des pièces: 
-### le pion:
+## les rôles des pièces et leurs spécificités: 
 
-### la tour:
+#### le pion:
 
-### le chevalier:
+#### la tour:
 
-### le fou:
+#### le chevalier:
 
-### le roi:
+#### le fou:
 
-### la reine:
+#### le roi:
+
+#### la reine:
