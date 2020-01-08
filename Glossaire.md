@@ -2,9 +2,15 @@ Nous allons définir ici les termes propres au domaine du projet:
 
 ## les rôles des pièces et leurs spécificités en programmation: 
 
+Un jeu d'échecs comporte 32 pièces, 16 blanches et 16 noires.
+Chaque camp possède les pièces suivantes : 1 roi, 1 dame, 2 cavaliers, 2 fous, 2 tours et 8 pions
+
+Une pièce ne peut jamais passer par-dessus une autre pièce excepté le cavalier. 
+Une pièce peut être prise par l'adversaire : une pièce est capturée quand une pièce arrive sur la même case qu'une pièce adverse. Dans ce cas la pièce capturée est retirée du jeu. 
+
 #### **le pion:**
 
-Le pion peut avancer uniquement de 2 cases lors de son premier déplacement. Pour son deuxième mouvement, il peut seulement avancer d'une case devant lui mais jamais reculer.
+Le pion peut avancer uniquement avancer de 2 cases lors de son premier déplacement. Pour son deuxième mouvement, il peut seulement avancer d'une case devant lui mais jamais reculer.
 La prise d'une pièce adverse se fait en diagonale, et d'une case. 
 **La  prise en passant** obéit à des règles strictes:  Lorsqu’un pion se trouve sur la cinquième rangée et que l’adversaire avance de deux cases un pion d’une colonne voisine (les deux pions se retrouvent alors côte-à-côte sur la même rangée), le premier pion peut prendre le second. 
 Le joueur avance ensuite son pion en diagonale sur la sixième rangée et la colonne du pion adverse, et ôte ce dernier de l’échiquier. 
@@ -44,5 +50,5 @@ Pour que le ROQUE soit réalisable:
 
 
 #### **la reine:**
-La reine est une pièce à longue portée. C'est à dire qu'elle est capable de se déplacer en ligne droite, verticalement, horizontalement, et diagonalement, sur un nombre quelconque de cases inoccupées. 
+La dame est une pièce à longue portée. C'est à dire qu'elle est capable de se déplacer en ligne droite, verticalement, horizontalement, et diagonalement, sur un nombre quelconque de cases inoccupées. 
 Au final, pour connaitre ses déplacements, il suffit de combiner les cases atteignables par un fou et d'une tour. 
