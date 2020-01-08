@@ -35,3 +35,13 @@ Mise en commun des pièces de l'échiquier (non finalisée).
 ### Membres : Anaïs et Camille
 
 Recherche sur le moteur du jeu et sur l'insertion d'image avec pygame. 
+
+# Hors séance
+
+### Membres : Anaïs et Elsa 
+
+Terminer l'insertion des images/pièces avec pygame.
+
+### Membres : Camille et Saphya
+
+Commencer à rédiger le rapport. 
