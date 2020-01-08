@@ -45,3 +45,14 @@ Terminer l'insertion des images/pièces avec pygame.
 ### Membres : Camille et Saphya
 
 Commencer à rédiger le rapport. 
+
+# Séance 4
+
+### Membres : Anaïs et Elsa 
+
+Déplacements des pièces.
+
+### Membre : Camille et Saphya
+
+Rédaction du rapport et gantt
+
