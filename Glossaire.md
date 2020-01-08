@@ -2,26 +2,26 @@ Nous allons définir ici les termes propres au domaine du projet:
 
 ## les rôles des pièces et leurs spécificités en programmation: 
 
-#### le pion:
+#### **le pion:**
 
 Le pion peut avancer uniquement avancer de 2 cases lors de son premier déplacement. Pour son deuxième mouvement, il peut seulement avancer d'une case devant lui mais jamais reculer.
 La prise d'une pièce adverse se fait en diagonale, et d'une case. 
 **La  prise en passant** obéit à des règles strictes:  Lorsqu’un pion se trouve sur la cinquième rangée et que l’adversaire avance de deux cases un pion d’une colonne voisine (les deux pions se retrouvent alors côte-à-côte sur la même rangée), le premier pion peut prendre le second. 
 Le joueur avance ensuite son pion en diagonale sur la sixième rangée et la colonne du pion adverse, et ôte ce dernier de l’échiquier. 
 
-#### la tour:
+####** la tour:**
 
 La tour se déplace verticalement et horizontalement. Elle peut se déplacer tant qu'elle n'est pas bloquée par une autre pièce du jeu.
 
-#### le cavalier:
+#### **le cavalier:**
 
 Le cavalier est la seule pièce qui peut passer par-dessus   d'autres pièces.
 
-#### le fou:
+#### **le fou:**
 
 Le fou se déplace en diagonale. Il peut se déplacer tant qu'il n'est pas bloqué par une autre pièce.
 
-#### le roi:
+#### **le roi:**
 Il peut se déplacer dans les 8 directions possibles.
 Le **roque** est le seul coup qui permet de déplacer 2 pièces simultanément.
 Il a pour but de mettre le Roi à l'abri et de centraliser la Tour avec laquelle il a "Roqué".
@@ -43,6 +43,6 @@ Pour que le ROQUE soit réalisable, plusieurs conditions doivent être satisfait
 5/ - Si le Roi durant la partie a subi des échecs, mais les a parés sans bouger de place, le Roque est possible.
 Lorsque toutes ces conditions sont satisfaites, le Roi se déplace de 2 cases vers sa Tour, et celle-ci vient se mettre prés de lui mais de l'autre coté.
 
-#### la reine:
+#### **la reine:**
 La dame est une pièce à longue portée. C'est à dire qu'elle est capable de se déplacer en ligne droite, verticalement, horizontalement, et diagonalement, sur un nombre quelconque de cases inoccupées. 
 Au final, pour connaitre ses déplacements, il suffit de combiner les cases atteignables par un fou et d'une tour. 
