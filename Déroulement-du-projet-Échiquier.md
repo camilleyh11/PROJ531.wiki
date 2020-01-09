@@ -36,7 +36,7 @@ Mise en commun des pièces de l'échiquier (non finalisée).
 
 Recherche sur le moteur du jeu et sur l'insertion d'image avec pygame. 
 
-# Hors séance
+# Hors séance (vacances de noël)
 
 ### Membres : Anaïs et Elsa 
 
@@ -44,9 +44,9 @@ Terminer l'insertion des images/pièces avec pygame.
 
 ### Membres : Camille et Saphya
 
-Commencer à rédiger le rapport. 
+Commencer la rédaction du rapport + recherche sur les méthodes agiles. 
 
-# Séance 4
+# Séance 4 et 5
 
 ### Membres : Anaïs et Elsa 
 
@@ -54,5 +54,24 @@ Déplacements des pièces finis. Gestion des tours avec deux joueurs humain (d'a
 
 ### Membre : Camille et Saphya
 
-Rédaction du rapport et gantt
+Rédaction du rapport + gantt
 
+# Séance 6
+
+### Membres : Anaïs et Elsa 
+
+Commenter le code et correction du déplacement du fou.
+Commencer à gérer les échecs.
+
+### Membre : Camille et Saphya
+
+Rapport: 
+- Finalisation du GANTT
+- PERT
+- SWOT
+
+# Séance 7
+
+### Membres : 
+
+### Membre : 
