@@ -52,7 +52,7 @@ Commencer la rédaction du rapport + recherche sur les méthodes agiles.
 
 Déplacements des pièces finis. Gestion des tours avec deux joueurs humain (d'abord les blancs puis les noirs). Gestion des pièces mangées.
 
-### Membre : Camille et Saphya
+### Membres : Camille et Saphya
 
 Rédaction du rapport + gantt
 
@@ -63,7 +63,7 @@ Rédaction du rapport + gantt
 Commenter le code et correction du déplacement du fou.
 Commencer à gérer les échecs.
 
-### Membre : Camille et Saphya
+### Membres : Camille et Saphya
 
 Rapport: 
 - Finalisation du GANTT
@@ -72,6 +72,11 @@ Rapport:
 
 # Séance 7
 
-### Membres : 
+### Membres : Camille et Saphya
 
-### Membre : 
+Modification du GANTT, PERT et glossaire.
+Finalisation du rapport.
+ 
+### Membres : Anaïs et Elsa
+
+Le roi ne peux pas se mettre en danger.
