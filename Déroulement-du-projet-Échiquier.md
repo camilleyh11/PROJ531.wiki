@@ -82,7 +82,11 @@ Finalisation du rapport.
 Le roi ne peux pas se mettre en danger.
 
 # Hors séance
+
+### Membres : Camille et Saphya
+
+Recherches pour l'IA.
  
 ### Membres : Anaïs et Elsa
 
-IA
+Faire jouer l'ordinateur. 
