@@ -80,3 +80,9 @@ Finalisation du rapport.
 ### Membres : Anaïs et Elsa
 
 Le roi ne peux pas se mettre en danger.
+
+# Hors séance
+ 
+### Membres : Anaïs et Elsa
+
+IA
