@@ -10,6 +10,8 @@ Une pièce peut être prise par l'adversaire : une pièce est capturée quand un
 
 ## les rôles des pièces et leurs spécificités en programmation: 
 #### **le pion:**
+***
+
 
 Le pion peut avancer uniquement avancer de 2 cases lors de son premier déplacement. Pour son deuxième mouvement, il peut seulement avancer d'une case devant lui mais jamais reculer.
 La prise d'une pièce adverse se fait en diagonale, et d'une case. 
