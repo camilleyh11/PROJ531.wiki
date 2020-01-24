@@ -86,6 +86,7 @@ Le roi ne peux pas se mettre en danger.
 ### Membres : Camille et Saphya
 
 Recherches pour l'IA.
+Modification du glossaire et rapport
  
 ### Membres : Anaïs et Elsa
 
