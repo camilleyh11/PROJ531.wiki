@@ -60,6 +60,9 @@ Pour que le ROQUE soit réalisable:
 > 4. Les cases le reliant à sa Tour doivent être vides.
 > 5. Si le Roi durant la partie a subi des échecs, mais les a parés sans bouger de place, le Roque est possible.
 
+##### **le pat:** 
+C'est une position dans laquelle le roi de la défense ne peut plus jouer sans se mettre en danger.        La partie est alors déclarée nulle (Il n'y a ni vainqueur, ni vaincu).                                   Le pat met donc immédiatement fin à la partie. 
+> Le Pat est parfois le seul recours pour ne pas perdre la partie. 
 
 #### **la reine:**
 ***
