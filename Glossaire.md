@@ -34,11 +34,11 @@ Le **roque** est le seul coup qui permet de déplacer 2 pièces simultanément.
 Il a pour but de mettre le Roi à l'abri et de centraliser la Tour avec laquelle il a "Roqué".
 
 Il existe 2 sortes de Roque: 	
-**Le petit Roque :**
+##### **Le petit Roque :**
 Entre le Roi et sa Tour 2 Cases sont vides.
 Le Roi se déplace de 2 cases vers sa Tour.
   	 
-**Le Grand Roque: **
+#####**Le Grand Roque: **
 Entre le Roi et sa Tour 3 cases sont vides.
 Le Roi se déplace de 2 cases vers sa Tour .
   	 
