@@ -69,3 +69,7 @@ C'est une position dans laquelle le roi de la défense ne peut plus jouer sans s
 
 La dame est une pièce à longue portée. C'est à dire qu'elle est capable de se déplacer en ligne droite, verticalement, horizontalement, et diagonalement, sur un nombre quelconque de cases inoccupées. 
 Au final, pour connaitre ses déplacements, il suffit de combiner les cases atteignables par un fou et d'une tour. 
+
+## La règle des 50 coups:
+Cette règle autorise qu’un des joueurs peut demander la partie nulle si 50 coups se sont écoulés depuis la dernière capture ou l'avancée d’un pion. 
+Au cas où l’un des joueurs continuerait à jouer indéfiniment sans progresser vers un mat, cette règle permet de mettre fin à une partie.
