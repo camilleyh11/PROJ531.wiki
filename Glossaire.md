@@ -38,7 +38,7 @@ Il existe 2 sortes de Roque:
 Entre le Roi et sa Tour 2 Cases sont vides.
 Le Roi se déplace de 2 cases vers sa Tour.
   	 
-#####**Le Grand Roque: **
+##### **Le Grand Roque:**
 Entre le Roi et sa Tour 3 cases sont vides.
 Le Roi se déplace de 2 cases vers sa Tour .
   	 
