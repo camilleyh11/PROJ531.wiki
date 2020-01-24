@@ -17,7 +17,7 @@ Le pion peut avancer uniquement avancer de 2 cases lors de son premier déplacem
 La prise d'une pièce adverse se fait en diagonale, et d'une case. 
 > **La  prise en passant** obéit à des règles strictes:  Lorsqu’un pion se trouve sur la cinquième rangée et que l’adversaire avance de deux cases un pion d’une colonne voisine (les deux pions se retrouvent alors côte-à-côte sur la même rangée), le premier pion peut prendre le second. 
 Le joueur avance ensuite son pion en diagonale sur la sixième rangée et la colonne du pion adverse, et ôte ce dernier de l’échiquier. 
-> **La promotion** se manifeste lorsque le pion a traversé tout l'échiquier et se transforme en l'une des pièces suivantes : cavalier, tour, fou ou dame.
+**La promotion** se manifeste lorsque le pion a traversé tout l'échiquier et se transforme en l'une des pièces suivantes : cavalier, tour, fou ou dame.
 
 #### **la tour:**
 ***
