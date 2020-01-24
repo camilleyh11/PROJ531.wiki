@@ -54,11 +54,11 @@ Entre le Roi et sa Tour 3 cases sont vides.
 Le Roi se déplace de 2 cases vers sa Tour .
   	 
 Pour que le ROQUE soit réalisable:
-1. Ni le Roi, ni la Tour ne doivent avoir bougé.
-2. Le Roi ne doit pas être en échec.
-3. Le Roi ne doit pas traverser une case où il serait en échec.
-4. Les cases le reliant à sa Tour doivent être vides.
-5. Si le Roi durant la partie a subi des échecs, mais les a parés sans bouger de place, le Roque est possible.
+> 1. Ni le Roi, ni la Tour ne doivent avoir bougé.
+> 2. Le Roi ne doit pas être en échec.
+> 3. Le Roi ne doit pas traverser une case où il serait en échec.
+> 4. Les cases le reliant à sa Tour doivent être vides.
+> 5. Si le Roi durant la partie a subi des échecs, mais les a parés sans bouger de place, le Roque est possible.
 
 
 #### **la reine:**
