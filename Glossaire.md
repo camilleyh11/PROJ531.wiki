@@ -19,18 +19,26 @@ La prise d'une pièce adverse se fait en diagonale, et d'une case.
 Le joueur avance ensuite son pion en diagonale sur la sixième rangée et la colonne du pion adverse, et ôte ce dernier de l’échiquier. **La promotion** se manifeste lorsque le pion a traversé tout l'échiquier et se transforme en l'une des pièces suivantes : cavalier, tour, fou ou dame.
 
 #### **la tour:**
+***
+
 
 La tour se déplace verticalement et horizontalement. Elle peut se déplacer tant qu'elle n'est pas bloquée par une autre pièce du jeu.
 
 #### **le cavalier:**
+***
+
 
 Le cavalier est la seule pièce qui peut passer par-dessus   d'autres pièces.
 
 #### **le fou:**
+***
+
 
 Le fou se déplace en diagonale. Il peut se déplacer tant qu'il n'est pas bloqué par une autre pièce.
 
 #### **le roi:**
+***
+
 Il peut se déplacer dans les 8 directions possibles.
 Le **roque** est le seul coup qui permet de déplacer 2 pièces simultanément.
 Il a pour but de mettre le Roi à l'abri et de centraliser la Tour avec laquelle il a "Roqué".
@@ -53,5 +61,7 @@ Pour que le ROQUE soit réalisable:
 
 
 #### **la reine:**
+***
+
 La dame est une pièce à longue portée. C'est à dire qu'elle est capable de se déplacer en ligne droite, verticalement, horizontalement, et diagonalement, sur un nombre quelconque de cases inoccupées. 
 Au final, pour connaitre ses déplacements, il suffit de combiner les cases atteignables par un fou et d'une tour. 
